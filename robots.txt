@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /og-card.html
+
+Host: https://golden-stars-rg.ru
+Sitemap: https://golden-stars-rg.ru/sitemap.xml

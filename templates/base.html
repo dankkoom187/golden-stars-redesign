@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.remove("no-js");document.documentElement.classList.add("js");</script>
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="robots" content="{{ROBOTS}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+  <meta name="theme-color" content="#351826">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="СК «Золотые Звёздочки»">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:image" content="https://golden-stars-rg.ru/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Художественная гимнастика для девочек от 3 лет — СК «Золотые Звёздочки», Москва">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/onest-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{{SCHEMA}}</script>
+</head>
+<body class="{{PAGE_CLASS}}">
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand brand--light" href="index.html">
+        <svg class="brand__star" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path d="M16 1.5c.8 8.2 6.3 13.7 14.5 14.5-8.2.8-13.7 6.3-14.5 14.5C15.2 22.3 9.7 16.8 1.5 16 9.7 15.2 15.2 9.7 16 1.5Z" fill="currentColor"/>
+          <path d="M25.5 2.5c.3 2.7 2.3 4.7 5 5-2.7.3-4.7 2.3-5 5-.3-2.7-2.3-4.7-5-5 2.7-.3 4.7-2.3 5-5Z" fill="currentColor" opacity=".7"/>
+        </svg>
+        <span class="brand__name">Золотые Звёздочки</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        {{NAV}}
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+79264323679">+7 926 432-36-79</a>
+        <a class="btn btn--gold btn--sm" href="kontakty.html#zapis">Пробное занятие</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" aria-expanded="false" data-menu-open>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="mobile-menu" id="mobile-menu" aria-label="Меню сайта">
+    <div class="mobile-menu__head">
+      <a class="brand brand--light" href="index.html" data-menu-close>
+        <svg class="brand__star" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path d="M16 1.5c.8 8.2 6.3 13.7 14.5 14.5-8.2.8-13.7 6.3-14.5 14.5C15.2 22.3 9.7 16.8 1.5 16 9.7 15.2 15.2 9.7 16 1.5Z" fill="currentColor"/>
+          <path d="M25.5 2.5c.3 2.7 2.3 4.7 5 5-2.7.3-4.7 2.3-5 5-.3-2.7-2.3-4.7-5-5 2.7-.3 4.7-2.3 5-5Z" fill="currentColor" opacity=".7"/>
+        </svg>
+        <span class="brand__name">Золотые Звёздочки</span>
+      </a>
+      <button class="mobile-menu__close" type="button" aria-label="Закрыть меню" data-menu-close>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      {{MOBILE_NAV}}
+    </nav>
+
+    <a class="btn btn--gold mobile-menu__cta" href="kontakty.html#zapis">Записаться на пробное</a>
+
+    <div class="mobile-menu__contact">
+      <a href="tel:+79264323679">+7 926 432-36-79</a>
+      <a href="mailto:info.33club@yandex.ru">info.33club@yandex.ru</a>
+      <p>Москва · Рассказовка, Московский, Митино</p>
+    </div>
+  </dialog>
+
+  <main id="main" tabindex="-1">
+{{BREADCRUMBS}}
+{{BODY}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="index.html">
+          <svg class="brand__star" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M16 1.5c.8 8.2 6.3 13.7 14.5 14.5-8.2.8-13.7 6.3-14.5 14.5C15.2 22.3 9.7 16.8 1.5 16 9.7 15.2 15.2 9.7 16 1.5Z" fill="currentColor"/>
+            <path d="M25.5 2.5c.3 2.7 2.3 4.7 5 5-2.7.3-4.7 2.3-5 5-.3-2.7-2.3-4.7-5-5 2.7-.3 4.7-2.3 5-5Z" fill="currentColor" opacity=".7"/>
+          </svg>
+          <span class="brand__name">Золотые Звёздочки</span>
+        </a>
+        <p class="footer__about">Растим гимнасток с 3 лет: бережно к здоровью, внимательно к характеру, серьёзно к результату.</p>
+        <div class="footer__social" role="group" aria-label="Социальные сети">
+          <a href="https://t.me/GoldenStarsRG" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://vk.com/rg_golden_stars_official" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+          <a href="https://wa.me/79264323679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Разделы сайта">
+        <h2 class="footer__title">Клуб</h2>
+        <a href="index.html#about">О клубе</a>
+        <a href="trenery.html">Тренеры</a>
+        <a href="filialy.html">Филиалы</a>
+        <a href="galereya.html">Галерея</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Родителям">
+        <h2 class="footer__title">Родителям</h2>
+        <a href="kontakty.html#zapis">Пробное занятие</a>
+        <a href="roditelyam.html#documents">Документы</a>
+        <a href="roditelyam.html#faq">Частые вопросы</a>
+        <a href="politika.html">Обработка данных</a>
+      </nav>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Контакты</h2>
+        <address class="footer__contact">
+          <a href="tel:+79264323679">+7 926 432-36-79</a>
+          <a href="mailto:info.33club@yandex.ru">info.33club@yandex.ru</a>
+          <span>Москва, пн–вс</span>
+        </address>
+        <a class="link-arrow link-arrow--light" href="kontakty.html">Все контакты</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 СК «Золотые Звёздочки». Все права защищены.</p>
+      <p><a href="politika.html">Политика обработки персональных данных</a></p>
+    </div>
+  </footer>
+
+  <nav class="mobile-bar" aria-label="Быстрые действия">
+    <a class="mobile-bar__call" href="tel:+79264323679">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      Позвонить
+    </a>
+    <a class="mobile-bar__cta" href="kontakty.html#zapis">Пробное занятие</a>
+  </nav>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

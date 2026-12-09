@@ -1,0 +1,53 @@
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="container">
+    <p class="kicker">Галерея</p>
+    <h1 id="page-title">За кулисами и на сцене</h1>
+    <p class="lead">Турниры, тренировки, сборы и команда. Фотографии из жизни клуба — без стоковых улыбок и постановочных «идеальных» кадров.</p>
+    <div class="page-hero__meta">
+      <span><b>24</b> фотографии</span>
+      <span><b>3</b> раздела: сцена, зал, команда</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="kicker">Фотографии клуба</p>
+        <h2 id="gallery-title">Выберите, что посмотреть</h2>
+      </div>
+      <p class="section__aside">Нажмите на кадр, чтобы открыть его крупнее. Фильтры помогут перейти к выступлениям, тренировкам или команде.</p>
+    </div>
+
+    {{GALLERY}}
+
+    <p class="stages__note">
+      <span>Фотографии публикуются с согласия родителей. Если нужен кадр без ребёнка в кадре — напишите нам.</span>
+      <a class="link-arrow" href="kontakty.html">Связаться с клубом</a>
+    </p>
+  </div>
+</section>
+
+<dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографий">
+  <div class="lightbox__inner">
+    <button class="lightbox__button lightbox__close" type="button" data-lightbox-close aria-label="Закрыть просмотр">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img data-lightbox-image src="assets/photos/stage-01-1100.webp" width="1100" height="733" alt="Фотография из галереи клуба">
+      <figcaption class="lightbox__bar">
+        <span class="lightbox__caption" data-lightbox-caption></span>
+        <span class="lightbox__count" data-lightbox-count aria-live="polite"></span>
+        <span class="lightbox__controls">
+          <button class="lightbox__button" type="button" data-lightbox-prev aria-label="Предыдущая фотография">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5 8 12l7 7" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <button class="lightbox__button" type="button" data-lightbox-next aria-label="Следующая фотография">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+</dialog>
